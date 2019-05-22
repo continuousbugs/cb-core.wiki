@@ -2,7 +2,7 @@ Continuous Bugs open source solution to find Bugs in Production in real time. We
 > Follow us [@continuousbugs](https://twitter.com/continuousbugs).
 
 ### How?
-You just need to stream your production app logs to our log parser, it parses and intelligently alerts if logs have any errors or exceptions. 
+You just need to stream your production application logs to our log parser, it parses and intelligently alerts if logs have any errors or exceptions. 
 
 ### Technology Stack ?
 Kafka, Druid and Superset. 
